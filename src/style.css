@@ -539,3 +539,6 @@ body:has(dialog[open]) {
     transform: none;
   }
 }
+.providers {
+  line-height: 1.6;
+}

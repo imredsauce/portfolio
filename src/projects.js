@@ -1,15 +1,16 @@
-import school from "./assets/school.svg";
+import merchant from "./assets/merchant.svg";
 import hotel from "./assets/hotel.svg";
-import parking from "./assets/parking.svg";
+import payments from "./assets/payments.svg";
 export const projects = [
   {
-    name: "Pay Parking",
+    name: "Payment Aggregator",
+    status: "In development",
     stack: "Vue.js · Laravel · REST APIs",
     summary:
-      "A parking payment application with a public merchant directory and a dashboard for staff.",
+      "I’m building a payment aggregator that connects merchant applications to payment services through REST APIs.",
     detail:
-      "The Vue interface separates the public directory from the tools staff use to manage merchants and payments. Laravel handles access permissions and the API integration that keeps payment records in sync.",
-    art: parking,
+      "Pay Parking is one of the integrations. It sends parking payments through the aggregator and keeps payment records in sync so staff can check transaction status.",
+    art: payments,
   },
   {
     name: "Habitat Hotels",
@@ -21,12 +22,12 @@ export const projects = [
     art: hotel,
   },
   {
-    name: "eLearning",
-    stack: "Vue.js · Laravel · Inertia",
+    name: "Merchant Portal",
+    stack: "Vue.js · Laravel · Vuetify",
     summary:
-      "A multi-tenant learning platform for schools and training providers.",
+      "A dashboard where merchants can collect payments, review transactions, and reconcile daily totals.",
     detail:
-      "Each organization has its own branded portal. Instructors create courses, lessons, and exams, while learners can save answers and track progress. Inertia connects the Vue pages to Laravel, which manages tenant data and assessment results.",
-    art: school,
+      "Staff can accept QR Ph payments and check individual transactions against the daily reconciliation report. Laravel manages access by role, and the Vue interface brings payment collection and reporting together.",
+    art: merchant,
   },
 ];

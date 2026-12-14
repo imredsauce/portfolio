@@ -22,7 +22,10 @@ async function open(project) {
         aria-haspopup="dialog"
         @click="open(project)"
       >
-        <ProjectArt :index="index" />
+        <span class="cover">
+          <ProjectArt :index="index" />
+          <span v-if="project.status" class="status">{{ project.status }}</span>
+        </span>
         <span class="row"
           >{{ project.name }}<svg><use href="#arrow" /></svg
         ></span>
@@ -47,3 +50,29 @@ async function open(project) {
     </dialog>
   </section>
 </template>
+
+<style scoped>
+.cover {
+  display: block;
+  position: relative;
+}
+.status {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: #101d49;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 5px 9px;
+}
+.status::before {
+  content: "";
+  display: inline-block;
+  margin-right: 7px;
+  width: 7px;
+  height: 7px;
+  background: #ffcf57;
+}
+</style>

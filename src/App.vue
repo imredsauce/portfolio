@@ -2,7 +2,6 @@
 import { ref, watch } from "vue";
 import Landscape from "./Landscape.vue";
 import Projects from "./Projects.vue";
-
 const dark = ref(false);
 try {
   dark.value = localStorage.theme === "dark";
@@ -85,13 +84,14 @@ watch(
       <div>
         <h2><span aria-hidden="true">02 /</span> About me</h2>
         <p>
-          I’m Red, a senior web developer working across the stack. My projects
-          range from parking payments and hotel reservations to online learning.
+          I’m Red, a senior web developer with experience building financial
+          software, merchant tools, and hotel booking systems.
         </p>
+        <h3>Finance experience</h3>
         <p>
-          I like working on both sides of a workflow. When a guest books a room,
-          for example, the front desk needs to see the same availability the
-          guest saw.
+          I’ve worked on core banking, loan management, and rates management
+          systems. I’m currently building a payment aggregator that connects
+          applications like Pay Parking to payment services through REST APIs.
         </p>
       </div>
       <dl>
@@ -106,6 +106,13 @@ watch(
         <div>
           <dt>REST APIs</dt>
           <dd>Design · Development · Integration</dd>
+        </div>
+        <div>
+          <dt>API integrations</dt>
+          <dd class="providers">
+            I’ve integrated APIs from UnionBank, AllBank, Maya, Xendit,
+            PayMongo, GCash, and Starpay.
+          </dd>
         </div>
       </dl>
     </section>

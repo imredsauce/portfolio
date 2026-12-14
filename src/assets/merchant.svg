@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242" font-family="Arial,sans-serif">
+<rect width="400" height="242" fill="#c9bcff"/>
+<rect x="22" y="22" width="356" height="215" rx="10" fill="#faf9ff"/>
+<path fill="#352976" d="M32 22H118V237H22V32Q22 22 32 22"/>
+<text x="34" y="49" fill="white" font-size="12" font-weight="bold">Merchant Portal</text>
+<rect x="29" y="68" width="82" height="22" rx="5" fill="#6851d8"/>
+<g fill="white" font-size="9"><text x="38" y="82">Dashboard</text><text x="38" y="107">Collect payment</text><text x="38" y="132">Transactions</text><text x="38" y="157">Daily report</text></g>
+<text x="134" y="51" fill="#252042" font-size="16" font-weight="bold">Payments today</text>
+<rect x="134" y="67" width="226" height="80" rx="8" fill="#e2dcff"/>
+<text x="146" y="92" font-size="10" fill="#503e9e">Total collected</text><text x="146" y="121" font-size="17" font-weight="bold" fill="#30265f">PHP 12,450</text>
+<path stroke="#7458ef" stroke-width="8" d="M264 130v-14m13 14v-30m13 30v-24m13 24V92m13 38v-21m13 21V88m13 42V80"/>
+<g fill="#30265f" font-size="10"><text x="134" y="168" font-size="12" font-weight="bold">Recent transactions</text><text x="134" y="192">QR Ph</text><text x="134" y="216">QR Ph</text><text x="286" y="192">PHP 250.00</text><text x="286" y="216">PHP 500.00</text></g>
+<g fill="#11654d" font-size="10"><text x="209" y="192">Paid</text><text x="209" y="216">Paid</text></g>
+</svg>

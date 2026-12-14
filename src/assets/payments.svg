@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242" font-family="Arial,sans-serif">
+<rect width="400" height="242" fill="#d1e7ff"/>
+<g fill="#fff" stroke="#a5c8ff"><rect x="20" y="35" width="118" height="48" rx="9"/><rect x="20" y="97" width="118" height="48" rx="9"/><rect x="20" y="159" width="118" height="48" rx="9"/></g>
+<path d="M138 59h23v124h-23m0-62h55" fill="none" stroke="#4370ce" stroke-width="2" stroke-dasharray="5 3"/>
+<g text-anchor="middle" font-size="13" font-weight="bold" fill="#152c53"><text x="79" y="64">Pay Parking</text><text x="79" y="126">Online checkout</text><text x="79" y="188">QR Ph</text></g>
+<rect x="191" y="62" width="185" height="118" rx="13" fill="#2056dc"/>
+<rect x="262" y="79" width="42" height="28" rx="4" fill="#ffcd55"/>
+<path d="M262 87h42" stroke="#193974" stroke-width="6"/>
+<g text-anchor="middle" fill="white"><text x="284" y="133" font-size="16" font-weight="bold">Payment Aggregator</text><text x="284" y="155" font-size="12">REST API</text></g>
+</svg>
