@@ -66,8 +66,8 @@ watch(
         <h1>Hi, I’m <span>Red</span><i aria-hidden="true">!</i></h1>
         <h2>Senior Web Developer</h2>
         <p>
-          I build apps with <b>Vue.js</b> and <b>Laravel</b>. I also design and
-          integrate <b>REST APIs</b>.
+          I build apps with <b>Vue.js</b>, <b>PHP</b>, and <b>Laravel</b>.
+          I also design and integrate <b>REST APIs</b>.
         </p>
         <div class="actions">
           <a class="primary" href="#projects"
