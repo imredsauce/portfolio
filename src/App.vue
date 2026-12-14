@@ -104,6 +104,10 @@ watch(
           <dd>Laravel · PHP · MySQL</dd>
         </div>
         <div>
+          <dt>Infrastructure &amp; tools</dt>
+          <dd>Docker · Linux CLI · AWS (basic)</dd>
+        </div>
+        <div>
           <dt>REST APIs</dt>
           <dd>Design · Development · Integration</dd>
         </div>
