@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242" font-family="Arial,sans-serif"><rect width="400" height="242" fill="#c9bcff"/>
+  <rect x="27" y="31" width="346" height="252" rx="12" fill="#faf9ff"/>
+  <path fill="#352976" d="M39 31H115V245H27V43Q27 31 39 31"/>
+  <text x="40" y="59" fill="white" font-size="13" font-weight="700">eLearning</text>
+  <rect x="34" y="78" width="74" height="22" rx="5" fill="#6851d8"/>
+  <g fill="white" font-size="8"><text x="43" y="92">▦　Dashboard</text><text x="43" y="117">▤　My courses</text><text x="43" y="142">◷　Schedule</text><text x="43" y="167">▥　Progress</text></g>
+  <text x="132" y="64" fill="#252042" font-size="17" font-weight="700">My courses</text>
+  <circle cx="347" cy="56" r="10" fill="#fabc73"/>
+  <rect x="131" y="79" width="225" height="81" rx="8" fill="#e2dcff"/><text x="143" y="100" font-size="9" fill="#6756bf">Continue learning</text><text x="143" y="120" font-size="13" font-weight="700" fill="#30265f">Web development</text>
+  <path stroke="#fff" stroke-width="5" d="M145 139h100"/><path stroke="#7458ef" stroke-width="5" d="M145 139h67"/>
+  <circle cx="308" cy="120" r="29" fill="#8161ed"/><text x="284" y="129" fill="white" font-size="25" font-weight="700">&lt;/&gt;</text>
+  <rect x="131" y="175" width="108" height="76" rx="8" fill="#ffe0aa"/><rect x="249" y="175" width="107" height="76" rx="8" fill="#a2e4dc"/><path fill="#ed8951" d="M185 187l-30 44h60z"/><circle cx="302" cy="215" r="25" fill="#319a97"/></svg>

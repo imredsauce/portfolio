@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242" font-family="Arial,sans-serif"><rect width="400" height="242" fill="#e5c6a3"/>
+  <rect x="28" y="31" width="344" height="240" rx="10" fill="#fffbf1"/>
+  <text x="45" y="56" fill="#453f2a" font-family="Georgia" font-size="16">Habitat</text><text x="220" y="54" font-size="8" fill="#453f2a">Our hotels　　 Rooms　　 Book now</text>
+  <path fill="#efbc88" d="M37 68h326v138H37z"/><circle cx="278" cy="114" r="31" fill="#ffedbc"/>
+  <path fill="#be8560" d="M37 98l44 10 60 26 57-20 81 35 84-42v99H37z"/>
+  <path fill="#67664b" d="M37 110l54 15 100 50 172-39v70H37z"/>
+  <path fill="#483e30" d="M37 137l77 12 75 33 174-30v54H37z"/>
+  <path fill="#212f2b" d="M37 159l44-26 50 26h-10v47H37zM265 176l50-23 48 21v32h-98z"/>
+  <path stroke="#ffce84" stroke-width="9" d="M59 167v20m15-20v20m15-20v20m15-20v20m187-8v17m15-17v17m15-17v17"/>
+  <text x="200" y="121" text-anchor="middle" fill="white" font-size="23" font-family="Georgia">Stay a little longer.</text>
+  <rect x="74" y="193" width="252" height="32" fill="#fffbf1"/><text x="88" y="212" fill="#453f2a" font-size="9">Check in　　　Check out　　　Guests</text><rect x="261" y="199" width="59" height="20" fill="#454c36"/><text x="277" y="212" fill="#fff" font-size="9">Search</text></svg>
